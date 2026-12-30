@@ -1,0 +1,13 @@
+# 本机运行时状态与隐私数据，禁止提交
+state.json
+user.json
+run.log
+bag-*.json
+reports/
+*.txt
+
+# 编辑器/系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
